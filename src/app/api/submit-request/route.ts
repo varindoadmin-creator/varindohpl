@@ -126,14 +126,22 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    // Wait for SMTP acceptance so a successful response means the request
-    // notification was accepted by the configured mail server.
-    await sendRequestNotification({ type, name, phone, address, samples: body.samples, items: body.items, notes });
+    // By here VIABooks has recorded the request, and it shows on VIA's
+    // Requests page and as a lead on the pipeline — that is the record the
+    // team works from. The email to contact@ is only a heads-up, so a mail
+    // server that is down or refuses the login is logged for us to fix, never
+    // shown to the customer as a failed request. Telling them it failed made
+    // them submit again and again, filing the same request in VIA each time.
+    try {
+      await sendRequestNotification({ type, name, phone, address, samples: body.samples, items: body.items, notes });
+    } catch (mailErr) {
+      console.error('[submit-request] Request saved in VIABooks, but the notification email failed:', mailErr);
+    }
 
     return NextResponse.json({ success: true });
 
   } catch (err) {
-    console.error('[submit-request] Request submission failed:', err);
+    console.error('[submit-request] VIABooks did not record the request:', err);
     return NextResponse.json(
       { success: false, error: 'Could not complete request submission. Please try again.' },
       { status: 500 }
