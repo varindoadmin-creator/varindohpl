@@ -87,7 +87,7 @@ export function Footer() {
               <span className="mb-1 block text-[10px] uppercase tracking-[0.16em] text-white/40">
                 {t('footer', 'phone', lang)}
               </span>
-              0812 8888 5224
+              0812 1001 5224
             </p>
             <p className="text-[13px] text-white/70">
               <span className="mb-1 block text-[10px] uppercase tracking-[0.16em] text-white/40">Email</span>
