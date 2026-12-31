@@ -72,7 +72,7 @@ gcloud run deploy $SERVICE \
   --source . --region $REGION --project $PROJECT \
   --allow-unauthenticated \
   --memory 1Gi --cpu 1 --min-instances 0 --max-instances 5 \
-  --set-env-vars "SMTP_HOST=smtp.gmail.com,SMTP_PORT=587,SMTP_USER=contact@varindo.co.id,VIABOOKS_API_URL=https://viabooks-601025884976.asia-southeast2.run.app,VIABOOKS_ORGANIZATION_ID=cmtn75jst0001w12y30bcrr6h" \
+  --set-env-vars "SMTP_HOST=smtp.gmail.com,SMTP_PORT=587,SMTP_USER=contact@varindo.co.id" \
   --set-secrets "ANTHROPIC_API_KEY=ANTHROPIC_API_KEY:latest,SMTP_PASS=SMTP_PASS:latest"
 ```
 
@@ -83,21 +83,19 @@ gcloud run deploy $SERVICE \
   filesystem is in-memory, so the ISR cache counts against this too.
 
 Both secrets already exist in the project and are shared with the other
-services. The site has no database of its own: Sample and Catalogue requests
-go to VIABooks, whose organization ID is `VIABOOKS_ORGANIZATION_ID`.
+services. The site has no database of its own.
 
 ## Verifying a deploy
 
 ```bash
 URL=$(gcloud run services describe $SERVICE --region $REGION --project $PROJECT --format='value(status.url)')
-for p in / /products /contact /request-sample /sitemap.xml /robots.txt /.well-known/assetlinks.json; do
+for p in / /products /contact /sitemap.xml /robots.txt /.well-known/assetlinks.json; do
   curl -s -o /dev/null -w "$p %{http_code}\n" $URL$p
 done
 ```
 
 - [ ] Product pages and images load (`/_next/image` exercises sharp).
 - [ ] AI chat replies (`/api/chat` → Anthropic).
-- [ ] Sample and Catalogue requests reach VIABooks; the notification email arrives.
 
 ## Domain
 

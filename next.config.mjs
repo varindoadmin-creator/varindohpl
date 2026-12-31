@@ -16,28 +16,18 @@ const nextConfig = {
   async redirects() {
     return [
       {
-        source: '/request-catalog',
-        destination: '/request-catalogue',
-        permanent: true,
-      },
-      {
         source: '/collections/new-collections',
         destination: '/collections/new-arrivals',
         permanent: true,
       },
-      // Price List requests were removed from the site. /price-list was in
-      // the sitemap, so send remaining links and crawlers to the nearest
-      // equivalent rather than a 404.
-      {
-        source: '/price-list',
-        destination: '/request-catalogue',
-        permanent: true,
-      },
-      {
-        source: '/price-list/download',
-        destination: '/request-catalogue',
-        permanent: true,
-      },
+      // The request forms (catalogue, sample, quote, and earlier the price
+      // list) were removed. Their addresses are still in search results and
+      // old messages, so each goes to the nearest page that can help instead
+      // of a 404. Temporary, so browsers forget them if a form returns.
+      ...['/request-catalogue', '/request-catalog', '/price-list', '/price-list/download']
+        .map((source) => ({ source, destination: '/products', permanent: false })),
+      ...['/request-sample', '/request-quote']
+        .map((source) => ({ source, destination: '/contact', permanent: false })),
     ];
   },
   images: {

@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Varindo — Dealer EDL High Pressure Laminates (HPL)',
-    description: 'Katalog EDL HPL Indonesia dengan harga, spesifikasi, sampel, dan dukungan pengiriman.',
+    description: 'Katalog EDL HPL Indonesia dengan harga, spesifikasi, dan dukungan pengiriman.',
     images: ['/hero-edl-wt-62.jpg'],
   },
 };

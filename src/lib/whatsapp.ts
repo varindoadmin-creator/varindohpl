@@ -21,33 +21,3 @@ export function buildProductEnquiryMessage(product: Product) {
     'Terima kasih.',
   ].join('\n');
 }
-
-export function buildSampleRequestMessage(product?: Product) {
-  if (!product) {
-    return [
-      'Halo Admin Varindo, saya ingin request sample EDL.',
-      '',
-      'Kode produk:',
-      '1.',
-      '2.',
-      '3.',
-      '',
-      'Nama / Perusahaan:',
-      'Kota pengiriman:',
-      '',
-      'Terima kasih.'
-    ].join('\n');
-  }
-
-  return [
-    'Halo Admin Varindo, saya ingin request sample untuk produk berikut:',
-    '',
-    `Produk: ${product.name}`,
-    `Kode: ${product.code}`,
-    '',
-    'Nama / Perusahaan:',
-    'Kota pengiriman:',
-    '',
-    'Terima kasih.'
-  ].join('\n');
-}

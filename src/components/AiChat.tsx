@@ -14,14 +14,12 @@ type Status = 'idle' | 'loading' | 'error';
 const QUICK_REPLIES_ID = [
   'Cari produk kayu / woodgrain',
   'Info gratis ongkir',
-  'Cara minta sampel?',
   'Hubungi tim Varindo',
 ];
 
 const QUICK_REPLIES_EN = [
   'Find a woodgrain product',
   'Free shipping information',
-  'How to request a sample?',
   'Contact the Varindo team',
 ];
 
@@ -77,8 +75,8 @@ export function AiChat() {
         setMessages([{
           role: 'assistant',
           content: lang === 'id'
-            ? 'Halo! Saya VIA, asisten virtual Varindo—Dealer Resmi EDL di Indonesia. Saya bisa membantu Anda menemukan produk HPL EDL, informasi harga, edgeband, sampel, dan pengiriman gratis di Jawa dan Bali. Apa yang bisa saya bantu?'
-            : 'Hello! I’m VIA, the virtual assistant for Varindo—an Authorized EDL Dealer in Indonesia. I can help with EDL HPL products, prices, edgebands, samples, and free shipping across Java and Bali. How can I help?'
+            ? 'Halo! Saya VIA, asisten virtual Varindo—Dealer Resmi EDL di Indonesia. Saya bisa membantu Anda menemukan produk HPL EDL, informasi harga, edgeband, dan pengiriman gratis di Jawa dan Bali. Apa yang bisa saya bantu?'
+            : 'Hello! I’m VIA, the virtual assistant for Varindo—an Authorized EDL Dealer in Indonesia. I can help with EDL HPL products, prices, edgebands, and free shipping across Java and Bali. How can I help?'
         }]);
       }
     }

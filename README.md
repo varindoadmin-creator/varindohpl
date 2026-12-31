@@ -10,7 +10,6 @@ A responsive Node.js / Next.js catalog for Varindo's EDL public product browsing
 - Clean product cards: product image, exact product name, and price only
 - WhatsApp-first enquiry flow instead of cart checkout
 - EDL swatch images mirrored from edleuro.com into Cloud Storage
-- Catalogue and sample requests sent to VIABooks
 - Optional Anthropic-powered customer chat and SMTP notifications
 
 ## Run locally
@@ -59,13 +58,6 @@ node scripts/import-edl-products-from-csv.mjs
 ```
 
 ## Environment variables
-
-Catalogue and sample requests (both have in-code defaults):
-
-```text
-VIABOOKS_API_URL=
-VIABOOKS_ORGANIZATION_ID=
-```
 
 Optional AI chat and email notifications:
 
