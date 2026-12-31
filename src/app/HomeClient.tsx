@@ -74,9 +74,6 @@ export function HomeClient({ allCount, newProducts, bestSellers }: Props) {
                 <Link href="/products" className="btn-primary bg-white text-edl-ink hover:bg-edl-paper">
                   {t('home', 'browseCta', lang)}
                 </Link>
-                <Link href="/request-sample" className="btn-ghost-white">
-                  {lang === 'id' ? 'Minta sampel' : 'Request samples'}
-                </Link>
               </div>
             </div>
           </div>

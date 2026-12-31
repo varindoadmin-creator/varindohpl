@@ -38,7 +38,7 @@ export default function PrivacyPage() {
               <section>
                 <h2 className="display text-2xl text-edl-ink mb-4">Informasi yang Kami Kumpulkan</h2>
                 <p>
-                  Kami hanya mengumpulkan informasi yang Anda berikan secara sukarela melalui formulir permintaan di situs web kami, yaitu:
+                  Situs web ini tidak memiliki formulir permintaan. Kami hanya menerima informasi yang Anda berikan secara sukarela saat menghubungi kami melalui WhatsApp, telepon, atau email, misalnya:
                 </p>
                 <ul className="mt-3 space-y-2 list-none pl-0">
                   {['Nama atau nama perusahaan', 'Alamat pengiriman', 'Nomor telepon'].map((item) => (
@@ -49,7 +49,7 @@ export default function PrivacyPage() {
                   ))}
                 </ul>
                 <p className="mt-4">
-                  Informasi ini dikumpulkan hanya melalui formulir Permintaan Sampel dan Permintaan Katalog, dan digunakan semata-mata untuk menindaklanjuti permintaan Anda.
+                  Informasi ini digunakan semata-mata untuk menindaklanjuti pertanyaan atau pesanan Anda.
                 </p>
               </section>
 
@@ -58,9 +58,9 @@ export default function PrivacyPage() {
                 <p>Informasi yang Anda berikan digunakan untuk:</p>
                 <ul className="mt-3 space-y-2 list-none pl-0">
                   {[
-                    'Memproses dan menindaklanjuti permintaan sampel atau katalog',
-                    'Menghubungi Anda mengenai permintaan yang telah diajukan',
-                    'Mengirimkan produk atau katalog ke alamat yang Anda berikan'
+                    'Menjawab pertanyaan dan memproses pesanan Anda',
+                    'Menghubungi Anda mengenai pertanyaan atau pesanan tersebut',
+                    'Mengirimkan produk ke alamat yang Anda berikan'
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-3">
                       <div className="mt-4 h-px w-4 shrink-0 bg-edl-ink" />
@@ -73,7 +73,7 @@ export default function PrivacyPage() {
               <section>
                 <h2 className="display text-2xl text-edl-ink mb-4">Penyimpanan Data</h2>
                 <p>
-                  Data yang Anda kirimkan melalui formulir disimpan dalam basis data yang hanya dapat diakses oleh tim internal Varindo. Kami tidak menjual, memperdagangkan, atau menyerahkan informasi pribadi Anda kepada pihak ketiga manapun.
+                  Informasi yang Anda berikan, termasuk melalui formulir permintaan yang dulu tersedia di situs ini, disimpan secara aman dan hanya dapat diakses oleh tim internal Varindo. Kami tidak menjual, memperdagangkan, atau menyerahkan informasi pribadi Anda kepada pihak ketiga manapun.
                 </p>
               </section>
 
@@ -121,7 +121,7 @@ export default function PrivacyPage() {
               <section>
                 <h2 className="display text-2xl text-edl-ink mb-4">Information We Collect</h2>
                 <p>
-                  We only collect information you voluntarily provide through the request forms on our website:
+                  This website has no request forms. We only receive information you voluntarily give us when you contact us by WhatsApp, phone, or email, such as:
                 </p>
                 <ul className="mt-3 space-y-2 list-none pl-0">
                   {['Name or company name', 'Delivery address', 'Phone number'].map((item) => (
@@ -132,7 +132,7 @@ export default function PrivacyPage() {
                   ))}
                 </ul>
                 <p className="mt-4">
-                  This information is collected only through the Sample Request and Catalogue Request forms, and is used solely to follow up on your request.
+                  This information is used solely to follow up on your enquiry or order.
                 </p>
               </section>
 
@@ -141,9 +141,9 @@ export default function PrivacyPage() {
                 <p>Information you provide is used to:</p>
                 <ul className="mt-3 space-y-2 list-none pl-0">
                   {[
-                    'Process and follow up on sample or catalogue requests',
-                    'Contact you regarding your submitted request',
-                    'Deliver products or catalogues to your provided address'
+                    'Answer your enquiries and process your orders',
+                    'Contact you about that enquiry or order',
+                    'Deliver products to your provided address'
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-3">
                       <div className="mt-4 h-px w-4 shrink-0 bg-edl-ink" />
@@ -156,7 +156,7 @@ export default function PrivacyPage() {
               <section>
                 <h2 className="display text-2xl text-edl-ink mb-4">Data Storage</h2>
                 <p>
-                  Data submitted through our forms is stored in a database accessible only by Varindo&apos;s internal team. We do not sell, trade, or transfer your personal information to any third parties.
+                  Information you give us, including through the request forms this website used to have, is stored securely and accessible only by Varindo&apos;s internal team. We do not sell, trade, or transfer your personal information to any third parties.
                 </p>
               </section>
 

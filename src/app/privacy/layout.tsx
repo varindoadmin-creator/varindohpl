@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Kebijakan Privasi',
-  description: 'Kebijakan privasi situs Varindo dan penanganan data untuk permintaan produk, sampel, dan katalog.',
+  description: 'Kebijakan privasi situs Varindo dan penanganan data untuk pertanyaan dan pesanan produk.',
   alternates: { canonical: '/privacy' },
 };
 
